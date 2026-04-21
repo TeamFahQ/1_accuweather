@@ -63,28 +63,28 @@ ${image $HOME/Accuweather_conky_script/temp/images/forecast_0.png -p  0,125 -s 4
 ${goto 55}${execi 600 sed -n '4p' $HOME/Accuweather_conky_script/temp/curr_cond|fold -w30}${color1}
 
 ${voffset 10}${goto 55}${image $HOME/Accuweather_conky_script/temp/images/forecast_1.png -p  0,170 -s 40x36}${font}${goto 55}${voffset -20}Today ${execi 600 sed -n '2p' $HOME/Accuweather_conky_script/temp/daily_forecast}: ${execi 600 sed -n '5p' $HOME/Accuweather_conky_script/temp/daily_forecast}° | ${execi 600 sed -n '4p' $HOME/Accuweather_conky_script/temp/daily_forecast}
-${goto 55}${execi 600 sed -n '6p' $HOME/Accuweather_conky_script/temp/daily_forecast}
+${goto 55}${scroll 30 2 ${execi 600 sed -n '6p' $HOME/Accuweather_conky_script/temp/daily_forecast}}
 
 ${voffset 20}${goto 55}${image $HOME/Accuweather_conky_script/temp/images/forecast_2.png -p  0,220 -s 40x36}${font}${goto 55}${voffset -20}${execi 600 sed -n '8p' $HOME/Accuweather_conky_script/temp/daily_forecast} ${execi 600 sed -n '9p' $HOME/Accuweather_conky_script/temp/daily_forecast}: ${execi 600 sed -n '12p' $HOME/Accuweather_conky_script/temp/daily_forecast}° | ${execi 600 sed -n '11p' $HOME/Accuweather_conky_script/temp/daily_forecast}°
-${goto 55}${execi 600 sed -n '13p' $HOME/Accuweather_conky_script/temp/daily_forecast}
+${goto 55}${scroll 30 2 ${execi 600 sed -n '13p' $HOME/Accuweather_conky_script/temp/daily_forecast}}
 
 ${voffset 20}${goto 55}${image $HOME/Accuweather_conky_script/temp/images/forecast_3.png -p  0,270 -s 40x36}${font}${goto 55}${voffset -20}${execi 600 sed -n '15p' $HOME/Accuweather_conky_script/temp/daily_forecast} ${execi 600 sed -n '16p' $HOME/Accuweather_conky_script/temp/daily_forecast}: ${execi 600 sed -n '19p' $HOME/Accuweather_conky_script/temp/daily_forecast}° | ${execi 600 sed -n '18p' $HOME/Accuweather_conky_script/temp/daily_forecast}°
-${goto 55}${execi 600 sed -n '20p' $HOME/Accuweather_conky_script/temp/daily_forecast}
+${goto 55}${scroll 30 2 ${execi 600 sed -n '20p' $HOME/Accuweather_conky_script/temp/daily_forecast}}
 
 ${voffset 22}${goto 55}${image $HOME/Accuweather_conky_script/temp/images/forecast_4.png -p  0,320 -s 40x36}${font}${goto 55}${voffset -20}${execi 600 sed -n '22p' $HOME/Accuweather_conky_script/temp/daily_forecast} ${execi 600 sed -n '23p' $HOME/Accuweather_conky_script/temp/daily_forecast}: ${execi 600 sed -n '26p' $HOME/Accuweather_conky_script/temp/daily_forecast}° | ${execi 600 sed -n '25p' $HOME/Accuweather_conky_script/temp/daily_forecast}°
-${goto 55}${execi 600 sed -n '27p' $HOME/Accuweather_conky_script/temp/daily_forecast}
+${goto 55}${scroll 30 2 ${execi 600 sed -n '27p' $HOME/Accuweather_conky_script/temp/daily_forecast}}
 
 ${voffset 20}${goto 55}${image $HOME/Accuweather_conky_script/temp/images/forecast_5.png -p  0,375 -s 40x36}${font}${goto 55}${voffset -20}${execi 600 sed -n '29p' $HOME/Accuweather_conky_script/temp/daily_forecast} ${execi 600 sed -n '30p' $HOME/Accuweather_conky_script/temp/daily_forecast}: ${execi 600 sed -n '33p' $HOME/Accuweather_conky_script/temp/daily_forecast}° | ${execi 600 sed -n '32p' $HOME/Accuweather_conky_script/temp/daily_forecast}°
-${goto 55}${execi 600 sed -n '34p' $HOME/Accuweather_conky_script/temp/daily_forecast}
+${goto 55}${scroll 30 2 ${execi 600 sed -n '34p' $HOME/Accuweather_conky_script/temp/daily_forecast}}
 
 ${voffset 20}${goto 55}${image $HOME/Accuweather_conky_script/temp/images/forecast_6.png -p  0,425 -s 40x36}${font}${goto 55}${voffset -20}${execi 600 sed -n '36p' $HOME/Accuweather_conky_script/temp/daily_forecast} ${execi 600 sed -n '37p' $HOME/Accuweather_conky_script/temp/daily_forecast}: ${execi 600 sed -n '40p' $HOME/Accuweather_conky_script/temp/daily_forecast}° | ${execi 600 sed -n '39p' $HOME/Accuweather_conky_script/temp/daily_forecast}°
-${goto 55}${execi 600 sed -n '41p' $HOME/Accuweather_conky_script/temp/daily_forecast}
+${goto 55}${scroll 30 2 ${execi 600 sed -n '41p' $HOME/Accuweather_conky_script/temp/daily_forecast}}
 
 ${voffset 20}${goto 55}${image $HOME/Accuweather_conky_script/temp/images/forecast_7.png -p  0,475 -s 40x36}${font}${goto 55}${voffset -20}${execi 600 sed -n '43p' $HOME/Accuweather_conky_script/temp/daily_forecast} ${execi 600 sed -n '44p' $HOME/Accuweather_conky_script/temp/daily_forecast}: ${execi 600 sed -n '47p' $HOME/Accuweather_conky_script/temp/daily_forecast}° | ${execi 600 sed -n '46p' $HOME/Accuweather_conky_script/temp/daily_forecast}°
-${goto 55}${execi 600 sed -n '48p' $HOME/Accuweather_conky_script/temp/daily_forecast}
+${goto 55}${scroll 30 2 ${execi 600 sed -n '48p' $HOME/Accuweather_conky_script/temp/daily_forecast}}
 
 ${voffset 20}${goto 55}${image $HOME/Accuweather_conky_script/temp/images/forecast_8.png -p  0,525 -s 40x36}${font}${goto 55}${voffset -20}${execi 600 sed -n '50p' $HOME/Accuweather_conky_script/temp/daily_forecast} ${execi 600 sed -n '51p' $HOME/Accuweather_conky_script/temp/daily_forecast}: ${execi 600 sed -n '54p' $HOME/Accuweather_conky_script/temp/daily_forecast}° | ${execi 600 sed -n '53p' $HOME/Accuweather_conky_script/temp/daily_forecast}°
-${goto 55}${execi 600 sed -n '55p' $HOME/Accuweather_conky_script/temp/daily_forecast}
+${goto 55}${scroll 30 2 ${execi 600 sed -n '55p' $HOME/Accuweather_conky_script/temp/daily_forecast}}
 
 ${voffset -5}${color2}${font Zekton:size=10:bold}${offset -1}SYSTEM ${voffset 4}${color1}${hr 2}
 ${color}${voffset 2}${offset -2}${font OpenLogos:size=12}Z${voffset -4}${font}${offset 3}${sysname}${offset 3}${kernel}  ${machine}
@@ -109,10 +109,10 @@ F-Mid:${execi 2 (sensors -f|grep -m 1 'F-Mid'|cut -c13-17)}${alignc}${alignr}F-L
 GPU: ${execi 2 sensors | grep junction | cut -c 16-19} °C${alignr}Fan: ${execi 2 sensors | grep fan1 | cut -c 14-21}
 
 ${voffset -15}${color2}${font Zekton:size=10:bold}${offset -1}NETWORK ${voffset 4}${color1}${hr 2}
-${color}${if_up wlp13s0}
-${voffset -25}${font Poky:size=12}Y${font}${goto 32}${voffset -1}Signal ${execi 10 ~/Accuweather_conky_script/wifi-scan|grep "%"|cut -c 1-4} ${alignr}${execi 10 iw dev wlp13s0 link | grep SSID | cut -d " " -f 2-}
-${voffset -1}${font VariShapes Solid:size=12}Q${font}${goto 32}${voffset -3}Download:${downspeed wlp13s0}${alignr}Total:${totaldown wlp13s0}
-${voffset -1}${font VariShapes Solid:size=12}q${font}${goto 32}${voffset -3}Upload:${upspeed wlp13s0}${alignr}Total:${totalup wlp13s0}
+${color}${if_up wlp15s0}
+${voffset -25}${font Poky:size=12}Y${font}${goto 32}${voffset -1}Signal ${execi 10 ~/Accuweather_conky_script/wifi-scan|grep "%"|cut -c 1-4} ${alignr}${execi 10 iw dev wlp15s0 link | grep SSID | cut -d " " -f 2-}
+${voffset -1}${font VariShapes Solid:size=12}Q${font}${goto 32}${voffset -3}Download:${downspeed wlp15s0}${alignr}Total:${totaldown wlp15s0}
+${voffset -1}${font VariShapes Solid:size=12}q${font}${goto 32}${voffset -3}Upload:${upspeed wlp15s0}${alignr}Total:${totalup wlp15s0}
 ${endif}
 ${voffset -18}${font Poky:size=12}Y${font}${goto 32}${voffset -1}Frequency${alignr}${execi 10 ~/Accuweather_conky_script/wifi-scan|grep freq|cut -c7-11}
 ]];
