@@ -31,12 +31,12 @@ conky.config = {
     stippled_borders = 0,
     background = false,
     use_spacer = 'left',
-    text_buffer_size = 1024,
-	no_buffers = false,
+    text_buffer_size = 4096,
+	no_buffers = true,
     short_units = true,
     pad_percents = 2,
     temperature_unit = 'fahrenheit',
-    update_interval = 1,
+    update_interval = 0.5,
     if_up_strictness = 'address',
 	cpu_avg_samples = 2,
 	net_avg_samples = 2,
@@ -58,7 +58,7 @@ ${font Zekton:size=24}${alignc}${time %b} ${font Zekton:size=22}${time %e} ${tim
 
 ${voffset -40}${color2}${font Zekton:size=10:bold}${offset -1}Weather ${voffset 4}${color1}${hr 2}
 ${color}
-${execi 10 bash $HOME/Accuweather_conky_script/accuweather -f2016}
+${execi 600 bash $HOME/Accuweather_conky_script/accuweather -f2016}
 ${image $HOME/Accuweather_conky_script/temp/images/forecast_0.png -p  0,125 -s 40x36}${font Zekton:size=12}${goto 55}${voffset -40}CURRENTLY: ${execi 600 sed -n '2p' $HOME/Accuweather_conky_script/temp/curr_cond}°
 ${goto 55}${execi 600 sed -n '4p' $HOME/Accuweather_conky_script/temp/curr_cond|fold -w30}${color1}
 
