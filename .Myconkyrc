@@ -100,7 +100,7 @@ ${voffset 2}${font StyleBats:size=9.9}k${voffset 1}${font} 10${offset 5}${cpugra
 ${voffset 2}${font StyleBats:size=9.9}k${voffset 1}${font} 13${offset 5}${cpugraph cpu13 8,50}${offset 8} 14 ${alignc}${cpugraph cpu14 8,50}${offset 5}${alignr} 15 ${alignr}${cpugraph cpu15 8,50}
 ${voffset 2}${font StyleBats:size=9.9}k${voffset 1}${font} 16${offset 5}${cpugraph cpu16 8,50}${offset 5} 17  ${alignc}${cpugraph cpu17 8,50}${offset 5}${alignr} 18 ${cpugraph cpu18 8,50}
 ${voffset 2}${font StyleBats:size=9.9}k${voffset 1}${font} 19${offset 5}${cpugraph cpu19 8,50}${offset 5}20 ${alignc}${cpugraph cpu20 8,50}${offset 5}${alignr} 21  ${cpugraph cpu21 8,50}
-${voffset 2}${font StyleBats:size=9.9}k${voffset 1}${font}22${offset 5}${cpugraph cpu22 8,50}${offset 5}23  ${alignc}${cpugraph cpu23 8,50}${offset 5}24 ${alignr}${cpugraph cpu24 8,50}
+${voffset 2}${font StyleBats:size=9.9}k${voffset 1}${font}22${offset 5}${cpugraph cpu22 8,50}${offset 5}23  ${alignc}${cpugraph cpu23 8,50}${offset 5}${alignr} 24 ${cpugraph cpu24 8,50}
 
 ${voffset -15}${color2}${font Zekton:size=10:bold}${offset -1}TEMPS & FANS ${voffset 4}${color1}${hr 2}
 ${color}${font}${voffset -2}CPU: ${execi 2 (sensors | grep -A 0 'CPU:'|cut -c16-21)}C${alignc}${alignr}CPU/Pump:${execi 2  (sensors -f| grep -A 0 'CPU Fan'|cut -c13-17)}/${execi 2  (sensors -f| grep -A 0 'Pump'|cut -c13-17)}
